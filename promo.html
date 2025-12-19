@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transmart - Slicing Tugas Sekolah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        transmart: {
+                            red: '#E31E24',
+                            blue: '#007BFF',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="bg-transmart-red sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between gap-6">
+                <a class="flex-shrink-0" href="#">
+                    <span class="text-white font-extrabold text-2xl tracking-wider">TRANSMART</span>
+                </a>
+                <nav class="hidden md:flex items-center justify-center flex-1 gap-8">
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="index.html">Home</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="promo.html">Promo</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="katalog.html">Katalog</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="store.html">Store</a>
+                </nav>
+            <div class="flex items-center gap-2 ml-auto">
+                <div class="relative hidden sm:flex items-center">
+                <input type="text" placeholder="Cari produk..." class="px-4 py-2 rounded-sm border-none focus:outline-none text-sm w-48" value>
+                <button class="bg-transmart-blue text-white px-4 py-2 font-medium hover:bg-opacity-90 transition-all">
+                    Cari
+                </button>
+                </div>
+                <button class="md:hidden text-white p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>  
+               </div>
+            </div>
+        </div>
+    </header>
+
+  <!-- main -->
+  <main class="flex-1">
+  <div class="container mx-auto px-4 py-12">
+
+    <div class="mb-12">
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2">Promo Terkini</h1>
+      <p class="text-gray-600">Dapatkan penawaran terbaik dan hemat hingga 70%</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+
+      <!-- Card 1 -->
+      <div class="rounded-lg overflow-hidden hover:shadow-xl transition-shadow cursor-pointer group">
+        <div class="h-48 relative group-hover:scale-105 transition-transform"
+          style="background: linear-gradient(135deg, rgb(255, 182, 193) 0%, rgb(255, 192, 203) 100%);"></div>
+        <div class="bg-white p-4 border border-gray-200">
+          <h3 class="font-bold text-gray-800 mb-3 line-clamp-2 h-14">GRATIS VOUCHER OISHIWA 10K</h3>
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Dari: 10 Nov</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Hingga: 30 Nov 2025</span>
+            </div>
+          </div>
+          <button class="w-full mt-4 bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="rounded-lg overflow-hidden hover:shadow-xl transition-shadow cursor-pointer group">
+        <div class="h-48 relative group-hover:scale-105 transition-transform"
+          style="background: linear-gradient(135deg, rgb(0, 102, 204) 0%, rgb(0, 168, 232) 100%);"></div>
+        <div class="bg-white p-4 border border-gray-200">
+          <h3 class="font-bold text-gray-800 mb-3 line-clamp-2 h-14">Electronic PRO Fair</h3>
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Dari: 15 Nov</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Hingga: 25 Nov 2025</span>
+            </div>
+          </div>
+          <button class="w-full mt-4 bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="rounded-lg overflow-hidden hover:shadow-xl transition-shadow cursor-pointer group">
+        <div class="h-48 relative group-hover:scale-105 transition-transform"
+          style="background: linear-gradient(135deg, rgb(255, 215, 0) 0%, rgb(255, 165, 0) 100%);"></div>
+        <div class="bg-white p-4 border border-gray-200">
+          <h3 class="font-bold text-gray-800 mb-3 line-clamp-2 h-14">Belanja Hemat Hari Ini 15%</h3>
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Dari: Setiap Hari</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Hingga: Terbatas</span>
+            </div>
+          </div>
+          <button class="w-full mt-4 bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="rounded-lg overflow-hidden hover:shadow-xl transition-shadow cursor-pointer group">
+        <div class="h-48 relative group-hover:scale-105 transition-transform"
+          style="background: linear-gradient(135deg, rgb(144, 238, 144) 0%, rgb(34, 139, 34) 100%);"></div>
+        <div class="bg-white p-4 border border-gray-200">
+          <h3 class="font-bold text-gray-800 mb-3 line-clamp-2 h-14">Trans Living Furniture Sale</h3>
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Dari: 20 Nov</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Hingga: 30 Nov 2025</span>
+            </div>
+          </div>
+          <button class="w-full mt-4 bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="rounded-lg overflow-hidden hover:shadow-xl transition-shadow cursor-pointer group">
+        <div class="h-48 relative group-hover:scale-105 transition-transform"
+          style="background: linear-gradient(135deg, rgb(147, 112, 219) 0%, rgb(106, 90, 205) 100%);"></div>
+        <div class="bg-white p-4 border border-gray-200">
+          <h3 class="font-bold text-gray-800 mb-3 line-clamp-2 h-14">Promo Bank Partners</h3>
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Dari: 10 Nov</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Hingga: 31 Desember 2025</span>
+            </div>
+          </div>
+          <button class="w-full mt-4 bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="rounded-lg overflow-hidden hover:shadow-xl transition-shadow cursor-pointer group">
+        <div class="h-48 relative group-hover:scale-105 transition-transform"
+          style="background: linear-gradient(135deg, rgb(255, 99, 71) 0%, rgb(220, 20, 60) 100%);"></div>
+        <div class="bg-white p-4 border border-gray-200">
+          <h3 class="font-bold text-gray-800 mb-3 line-clamp-2 h-14">Trans Hardware Diskon</h3>
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Dari: 5 Nov</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Hingga: 30 Nov 2025</span>
+            </div>
+          </div>
+          <button class="w-full mt-4 bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="rounded-lg overflow-hidden hover:shadow-xl transition-shadow cursor-pointer group">
+        <div class="h-48 relative group-hover:scale-105 transition-transform"
+          style="background: linear-gradient(135deg, rgb(255, 105, 180) 0%, rgb(255, 20, 147) 100%);"></div>
+        <div class="bg-white p-4 border border-gray-200">
+          <h3 class="font-bold text-gray-800 mb-3 line-clamp-2 h-14">Groceries Weekend Spesial</h3>
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Dari: Jumat - Minggu</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Hingga: Setiap Minggu</span>
+            </div>
+          </div>
+          <button class="w-full mt-4 bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="rounded-lg overflow-hidden hover:shadow-xl transition-shadow cursor-pointer group">
+        <div class="h-48 relative group-hover:scale-105 transition-transform"
+          style="background: linear-gradient(135deg, rgb(30, 144, 255) 0%, rgb(135, 206, 235) 100%);"></div>
+        <div class="bg-white p-4 border border-gray-200">
+          <h3 class="font-bold text-gray-800 mb-3 line-clamp-2 h-14">Member Exclusive Deals</h3>
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Dari: Sepanjang Tahun</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-calendar" aria-hidden="true">
+                <path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+              <span>Hingga: Terbatas Stok</span>
+            </div>
+          </div>
+          <button class="w-full mt-4 bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+  <!-- FOOTER -->
+  <footer class="bg-transmart-red text-white pt-12 pb-6 mt-20">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            
+            <div>
+                <h2 class="text-2xl font-bold mb-4">TRANSMART</h2>
+                <p class="text-sm opacity-80 leading-relaxed max-w-xs">
+                    Toko serba ada dengan harga terbaik dan produk berkualitas.
+                </p>
+            </div>
+            
+            
+            <div>
+                <h4 class="font-bold mb-4 text-lg">Menu</h4>
+                <ul class="space-y-2 text-sm opacity-90">
+                    <li><a href="index.html" class="hover:underline">Home</a></li>
+                    <li><a href="promo.html" class="hover:underline">Promo</a></li>
+                    <li><a href="katalog.html" class="hover:underline">Katalog</a></li>
+                    <li><a href="store.html" class="hover:underline">Store</a></li>
+                </ul>
+            </div>
+
+            
+            <div>
+                <h4 class="font-bold mb-4 text-lg">Ikuti Kami</h4>
+                <div class="flex gap-4">
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">F</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">I</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">T</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">Y</a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white/20 pt-6 text-center text-xs opacity-70">
+            © 2024 - 2025 Transmart. All Rights Reserved.
+        </div>
+    </footer>
+
+
+</body>
+</html>

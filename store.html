@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transmart - Slicing Tugas Sekolah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        transmart: {
+                            red: '#E31E24',
+                            blue: '#007BFF',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="bg-transmart-red sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between gap-6">
+                <a class="flex-shrink-0" href="#">
+                    <span class="text-white font-extrabold text-2xl tracking-wider">TRANSMART</span>
+                </a>
+                <nav class="hidden md:flex items-center justify-center flex-1 gap-8">
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="index.html">Home</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="promo.html">Promo</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="katalog.html">Katalog</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="store.html">Store</a>
+                </nav>
+            <div class="flex items-center gap-2 ml-auto">
+                <div class="relative hidden sm:flex items-center">
+                <input type="text" placeholder="Cari produk..." class="px-4 py-2 rounded-sm border-none focus:outline-none text-sm w-48" value>
+                <button class="bg-transmart-blue text-white px-4 py-2 font-medium hover:bg-opacity-90 transition-all">
+                    Cari
+                </button>
+                </div>
+                <button class="md:hidden text-white p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>  
+               </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+  <main class="flex-1">
+  <div class="container mx-auto px-4 py-12">
+    
+    <!-- Title -->
+    <div class="mb-12">
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2">Lokasi Toko Transmart</h1>
+      <p class="text-gray-600">Kunjungi salah satu toko Transmart kami di seluruh Indonesia</p>
+    </div>
+
+    <!-- Cards List -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+
+      <!-- CARD 1 -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow hover:border-transmart-red">
+        <div class="bg-transmart-red text-white p-4">
+          <h2 class="text-xl font-bold mb-1">Transmart Cibubur</h2>
+          <p class="text-sm opacity-90">Jakarta Timur</p>
+        </div>
+
+        <div class="p-6 space-y-4">
+          <!-- Alamat -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-map-pin text-transmart-red" aria-hidden="true">
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                </path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Alamat</p>
+              <p class="text-sm text-gray-600">Jl. Raya Cibubur No. 1, Jakarta Timur 13720</p>
+            </div>
+          </div>
+
+          <!-- Telepon -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-phone text-transmart-blue" aria-hidden="true">
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                </path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Telepon</p>
+              <a href="tel:(021) 8234-5678" class="text-sm text-transmart-blue hover:underline">(021) 8234-5678</a>
+            </div>
+          </div>
+
+          <!-- Jam Operasional -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-clock text-transmart-red" aria-hidden="true">
+                <path d="M12 6v6l4 2"></path>
+                <circle cx="12" cy="12" r="10"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Jam Operasional</p>
+              <p class="text-sm text-gray-600">Senin - Minggu: 09:00 - 22:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-6 pb-6">
+          <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Peta
+          </button>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+       <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow hover:border-transmart-red">
+        <div class="bg-transmart-red text-white p-4">
+          <h2 class="text-xl font-bold mb-1">Transmart Mal Taman Anggrek</h2>
+          <p class="text-sm opacity-90">Jakarta Barat</p>
+        </div>
+
+        <div class="p-6 space-y-4">
+          <!-- Alamat -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-map-pin text-transmart-red" aria-hidden="true">
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                </path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Alamat</p>
+              <p class="text-sm text-gray-600">Mal Taman Anggrek Lt. 3, Jl. Letjen S. Parman, Jakarta Barat</p>
+            </div>
+          </div>
+
+          <!-- Telepon -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-phone text-transmart-blue" aria-hidden="true">
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                </path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Telepon</p>
+              <a href="tel:(021) 8234-5678" class="text-sm text-transmart-blue hover:underline">(021) 5670-8901</a>
+            </div>
+          </div>
+
+          <!-- Jam Operasional -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-clock text-transmart-red" aria-hidden="true">
+                <path d="M12 6v6l4 2"></path>
+                <circle cx="12" cy="12" r="10"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Jam Operasional</p>
+              <p class="text-sm text-gray-600">Senin - Minggu: 10:00 - 22:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-6 pb-6">
+          <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Peta
+          </button>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow hover:border-transmart-red">
+        <div class="bg-transmart-red text-white p-4">
+          <h2 class="text-xl font-bold mb-1">Transmart Grand Indonesia</h2>
+          <p class="text-sm opacity-90">Jakarta Pusat</p>
+        </div>
+
+        <div class="p-6 space-y-4">
+          <!-- Alamat -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-map-pin text-transmart-red" aria-hidden="true">
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                </path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Alamat</p>
+              <p class="text-sm text-gray-600">Grand Indonesia, Jl. MH. Thamrin No. 1, Jakarta Pusat</p>
+            </div>
+          </div>
+
+          <!-- Telepon -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-phone text-transmart-blue" aria-hidden="true">
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                </path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Telepon</p>
+              <a href="tel:(021) 8234-5678" class="text-sm text-transmart-blue hover:underline">(021) 2300-1234</a>
+            </div>
+          </div>
+
+          <!-- Jam Operasional -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-clock text-transmart-red" aria-hidden="true">
+                <path d="M12 6v6l4 2"></path>
+                <circle cx="12" cy="12" r="10"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Jam Operasional</p>
+              <p class="text-sm text-gray-600">Senin - Minggu: 10:00 - 21:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-6 pb-6">
+          <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Peta
+          </button>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow hover:border-transmart-red">
+        <div class="bg-transmart-red text-white p-4">
+          <h2 class="text-xl font-bold mb-1">Transmart Senayan City</h2>
+          <p class="text-sm opacity-90">Jakarta Selatan</p>
+        </div>
+
+        <div class="p-6 space-y-4">
+          <!-- Alamat -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-map-pin text-transmart-red" aria-hidden="true">
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                </path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Alamat</p>
+              <p class="text-sm text-gray-600">Senayan City Lt. 2, Jl. Asia Afrika, Jakarta Selatan</p>
+            </div>
+          </div>
+
+          <!-- Telepon -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-phone text-transmart-blue" aria-hidden="true">
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                </path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Telepon</p>
+              <a href="tel:(021) 8234-5678" class="text-sm text-transmart-blue hover:underline">(021) 5708-8888</a>
+            </div>
+          </div>
+
+          <!-- Jam Operasional -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-clock text-transmart-red" aria-hidden="true">
+                <path d="M12 6v6l4 2"></path>
+                <circle cx="12" cy="12" r="10"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Jam Operasional</p>
+              <p class="text-sm text-gray-600">Senin - Minggu: 10:00 - 21:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-6 pb-6">
+          <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Peta
+          </button>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow hover:border-transmart-red">
+        <div class="bg-transmart-red text-white p-4">
+          <h2 class="text-xl font-bold mb-1">Transmart Summarecon Bogor</h2>
+          <p class="text-sm opacity-90">Bogor</p>
+        </div>
+
+        <div class="p-6 space-y-4">
+          <!-- Alamat -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-map-pin text-transmart-red" aria-hidden="true">
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                </path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Alamat</p>
+              <p class="text-sm text-gray-600">Summarecon Bogor Lt. 1, Jl. Raya Bogor KM. 21, Bogor</p>
+            </div>
+          </div>
+
+          <!-- Telepon -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-phone text-transmart-blue" aria-hidden="true">
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                </path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Telepon</p>
+              <a href="tel:(021) 8234-5678" class="text-sm text-transmart-blue hover:underline">(0251) 8234-5678</a>
+            </div>
+          </div>
+
+          <!-- Jam Operasional -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-clock text-transmart-red" aria-hidden="true">
+                <path d="M12 6v6l4 2"></path>
+                <circle cx="12" cy="12" r="10"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Jam Operasional</p>
+              <p class="text-sm text-gray-600">Senin - Minggu: 09:00 - 22:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-6 pb-6">
+          <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Peta
+          </button>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow hover:border-transmart-red">
+        <div class="bg-transmart-red text-white p-4">
+          <h2 class="text-xl font-bold mb-1">Transmart Bintaro</h2>
+          <p class="text-sm opacity-90">Tangerang</p>
+        </div>
+
+        <div class="p-6 space-y-4">
+          <!-- Alamat -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-map-pin text-transmart-red" aria-hidden="true">
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                </path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Alamat</p>
+              <p class="text-sm text-gray-600">Bintaro Jaya Xchange Lt. 2, Tangerang Selatan</p>
+            </div>
+          </div>
+
+          <!-- Telepon -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-phone text-transmart-blue" aria-hidden="true">
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                </path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Telepon</p>
+              <a href="tel:(021) 8234-5678" class="text-sm text-transmart-blue hover:underline">(021) 7456-8901</a>
+            </div>
+          </div>
+
+          <!-- Jam Operasional -->
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-clock text-transmart-red" aria-hidden="true">
+                <path d="M12 6v6l4 2"></path>
+                <circle cx="12" cy="12" r="10"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-700 mb-1">Jam Operasional</p>
+              <p class="text-sm text-gray-600">Senin - Minggu: 09:00 - 22:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-6 pb-6">
+          <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+            Lihat Peta
+          </button>
+        </div>
+      </div>
+    </div>
+    
+
+    <!-- CTA -->
+    <div class="bg-gray-50 border border-gray-200 rounded-lg p-8 text-center">
+      <h3 class="text-2xl font-bold text-gray-800 mb-3">Tidak menemukan toko di area Anda?</h3>
+      <p class="text-gray-600 mb-6">Hubungi kami untuk informasi lebih lanjut tentang pembukaan toko di area Anda</p>
+      <button class="bg-transmart-red text-white px-8 py-3 rounded font-semibold hover:bg-opacity-90 transition-all">
+        Hubungi Kami
+      </button>
+    </div>
+  </div>
+</main>
+
+
+   <!-- FOOTER -->
+  <footer class="bg-transmart-red text-white pt-12 pb-6 mt-20">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            
+            <div>
+                <h2 class="text-2xl font-bold mb-4">TRANSMART</h2>
+                <p class="text-sm opacity-80 leading-relaxed max-w-xs">
+                    Toko serba ada dengan harga terbaik dan produk berkualitas.
+                </p>
+            </div>
+            
+            
+            <div>
+                <h4 class="font-bold mb-4 text-lg">Menu</h4>
+                <ul class="space-y-2 text-sm opacity-90">
+                    <li><a href="index.html" class="hover:underline">Home</a></li>
+                    <li><a href="promo.html" class="hover:underline">Promo</a></li>
+                    <li><a href="katalog.html" class="hover:underline">Katalog</a></li>
+                    <li><a href="store.html" class="hover:underline">Store</a></li>
+                </ul>
+            </div>
+
+            
+            <div>
+                <h4 class="font-bold mb-4 text-lg">Ikuti Kami</h4>
+                <div class="flex gap-4">
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">F</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">I</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">T</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">Y</a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white/20 pt-6 text-center text-xs opacity-70">
+            © 2024 - 2025 Transmart. All Rights Reserved.
+        </div>
+    </footer>
+    
+</body>
+</html>
+

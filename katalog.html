@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transmart - Slicing Tugas Sekolah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        transmart: {
+                            red: '#E31E24',
+                            blue: '#007BFF',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="bg-transmart-red sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between gap-6">
+                <a class="flex-shrink-0" href="#">
+                    <span class="text-white font-extrabold text-2xl tracking-wider">TRANSMART</span>
+                </a>
+                <nav class="hidden md:flex items-center justify-center flex-1 gap-8">
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="index.html">Home</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="promo.html">Promo</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="katalog.html">Katalog</a>
+                    <a class="text-white font-medium hover:text-gray-100 transition-colors" href="store.html">Store</a>
+                </nav>
+            <div class="flex items-center gap-2 ml-auto">
+                <div class="relative hidden sm:flex items-center">
+                <input type="text" placeholder="Cari produk..." class="px-4 py-2 rounded-sm border-none focus:outline-none text-sm w-48" value>
+                <button class="bg-transmart-blue text-white px-4 py-2 font-medium hover:bg-opacity-90 transition-all">
+                    Cari
+                </button>
+                </div>
+                <button class="md:hidden text-white p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>  
+               </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1">
+        <div class="container mx-auto px-4 py-12">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">
+                Katalog Produk
+            </h1>
+            <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                <div class="md:col-span-1">
+                    <div class="bg-white border border-gray-200 rounded-lg p-4">
+                        <h2 class="font-bold text-lg mb-4 text-gray-800">
+                            Filter
+                        </h2>
+                        <div class="mb-6">
+                            <button class="w-full flex items-center justify-between font-semibold text-gray-800 hover:text-transmart-red transition-colors">
+                                Kategori
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform rotate-180" aria-hidden="true">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </button>
+                            <div class="mt-3 space-y-2">
+                                <label class="flex items-center cursor-pointer hover:text-transmart-red transition-colors">
+                                    <input type="radio" name="category" class="mr-2" value="" checked="">
+                                    <span class="text-sm">
+                                        Semua Kategori
+                                    </span>
+                                </label>
+                                <label class="flex items-center cursor-pointer hover:text-transmart-red transition-colors">
+                                    <input type="radio" name="category" class="mr-2" value="Electronic Pro Fair">
+                                    <span class="text-sm">
+                                        Electronic Pro Fair
+                                    </span>
+                                </label>
+                                <label class="flex items-center cursor-pointer hover:text-transmart-red transition-colors">
+                                    <input type="radio" name="category" class="mr-2" value="Groceries">
+                                    <span class="text-sm">
+                                        Groceries
+                                    </span>
+                                </label>
+                                <label class="flex items-center cursor-pointer hover:text-transmart-red transition-colors">
+                                    <input type="radio" name="category" class="mr-2" value="Trans Living">
+                                    <span class="text-sm">
+                                        Trans Living
+                                    </span>
+                                </label>
+                                <label class="flex items-center cursor-pointer hover:text-transmart-red transition-colors">
+                                    <input type="radio" name="category" class="mr-2" value="Trans Hardware">
+                                    <span class="text-sm">
+                                        Trans Hardware
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <button class="w-full flex items-center justify-between font-semibold text-gray-800 hover:text-transmart-red transition-colors">
+                                Harga
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform" aria-hidden="true">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        
+                        <button class="w-full bg-transmart-red text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+                            Reset Filter
+                        </button>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3 lg:col-span-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity" style="background: linear-gradient(135deg, rgb(224, 231, 255) 0%, rgb(199, 210, 254) 100%);"></div>
+                            <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">
+                                    Washing Machine 8kg
+                                </h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">
+                                    Rp 2.499.000
+                                </p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity" style="background: linear-gradient(135deg, rgb(221, 214, 254) 0%, rgb(196, 181, 253) 100%);"></div>
+                            <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">
+                                    Smart TV 43 Inch
+                                </h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">
+                                    Rp 3.299.000
+                                </p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity" style="background: linear-gradient(135deg, rgb(219, 234, 254) 0%, rgb(186, 230, 253) 100%);"></div>
+                            <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">
+                                    Microwave Oven
+                                </h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">
+                                    Rp 1.599.000
+                                </p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity" style="background: linear-gradient(135deg, rgb(254, 202, 202) 0%, rgb(252, 165, 165) 100%);"></div>
+                            <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">
+                                    Air Fryer 5L
+                                </h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">
+                                    Rp 899.000
+                                </p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity" style="background: linear-gradient(135deg, rgb(251, 207, 232) 0%, rgb(249, 168, 212) 100%);"></div>
+                            <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">
+                                    Beras Premium 10kg
+                                </h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">
+                                    Rp 129.000
+                                </p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity" style="background: linear-gradient(135deg, rgb(254, 215, 170) 0%, rgb(253, 186, 116) 100%);"></div>
+                            <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">
+                                    Minyak Goreng 2L
+                                </h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">
+                                    Rp 39.000
+                                </p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity"style="background: linear-gradient(135deg, rgb(254, 226, 226) 0%, rgb(254, 202, 202) 100%);"></div>
+                                <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">Susu Cair 1L</h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">Rp 16.000</p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity"style="background: linear-gradient(135deg, rgb(254, 243, 199) 0%, rgb(253, 230, 138) 100%);"></div>
+                                <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">Tepung Terigu 1kg</h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">Rp 8.000</p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity"style="background: linear-gradient(135deg, rgb(209, 213, 219) 0%, rgb(229, 231, 235) 100%);"></div>
+                                <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">Sofa Ruang Tamu</h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">Rp 4.999.000</p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity"style="background: linear-gradient(135deg, rgb(243, 232, 255) 0%, rgb(233, 213, 255) 100%);"></div>
+                                <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">Meja Makan 6 Tempat</h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">Rp 2.799.000</p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity"style="background: linear-gradient(135deg, rgb(224, 231, 255) 0%, rgb(199, 210, 254) 100%);"></div>
+                                <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">Tempat Tidur Queen</h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">Rp 3.499.000</p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow group cursor-pointer">
+                            <div class="h-40 group-hover:opacity-90 transition-opacity"style="background: linear-gradient(135deg, rgb(204, 251, 241) 0%, rgb(153, 246, 228) 100%);"></div>
+                                <div class="p-4">
+                                <h3 class="font-semibold text-gray-800 text-sm mb-2 line-clamp-2">Rak Penyimpanan</h3>
+                                <p class="text-transmart-red font-bold text-lg mb-3">Rp 599.000</p>
+                                <button class="w-full bg-transmart-blue text-white py-2 rounded font-semibold hover:bg-opacity-90 transition-all text-sm">
+                                    Tambah ke Keranjang
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-transmart-red text-white pt-12 pb-6 mt-20">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            
+            <div>
+                <h2 class="text-2xl font-bold mb-4">TRANSMART</h2>
+                <p class="text-sm opacity-80 leading-relaxed max-w-xs">
+                    Toko serba ada dengan harga terbaik dan produk berkualitas.
+                </p>
+            </div>
+            
+        
+            <div>
+                <h4 class="font-bold mb-4 text-lg">Menu</h4>
+                <ul class="space-y-2 text-sm opacity-90">
+                    <li><a href="index.html" class="hover:underline">Home</a></li>
+                    <li><a href="promo.html" class="hover:underline">Promo</a></li>
+                    <li><a href="katalog.html" class="hover:underline">Katalog</a></li>
+                    <li><a href="store.html" class="hover:underline">Store</a></li>
+                </ul>
+            </div>
+
+            
+            <div>
+                <h4 class="font-bold mb-4 text-lg">Ikuti Kami</h4>
+                <div class="flex gap-4">
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">F</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">I</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">T</a>
+                    <a href="#" class="w-8 h-8 border border-white/50 rounded flex items-center justify-center hover:bg-white hover:text-red-600 transition">Y</a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white/20 pt-6 text-center text-xs opacity-70">
+            © 2024 - 2025 Transmart. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
+
